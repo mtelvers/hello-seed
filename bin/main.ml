@@ -2,7 +2,7 @@
    can curl and visually confirm which build is running. Bump [version] in a
    new commit and watch seed swap the running child. *)
 
-let version = "v3"
+let version = "v4"
 
 let handler _conn req _body =
   let path = Http.Request.resource req in
