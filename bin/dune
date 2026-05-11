@@ -1,0 +1,5 @@
+(executable
+ (name main)
+ (public_name hello-seed)
+ (package hello-seed)
+ (libraries cohttp-eio eio_main fmt logs logs.fmt))
